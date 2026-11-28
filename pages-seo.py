@@ -9,9 +9,9 @@ DOSSIER = '/oisellerieange/'    # chemin du site sur GitHub Pages (pour la page 
 APERCU = True                   # False a la mise en ligne : robots.txt ouvert
 
 # Ancres de l'accueil qui deviennent des pages dediees
-MENU = {'#oiseaux': 'oiseaux/', '#boutique': 'boutique/', '#magasin': 'magasin/'}
+MENU = {'#oiseaux': 'oiseaux/', '#boutique': 'boutique/', '#magasin': 'magasin/', '#conseils': 'conseils/'}
 # Ancres qui restent sur l'accueil (depuis une sous-page : ../#ancre)
-ANCRES_ACCUEIL = ('#conseils', '#contact')
+ANCRES_ACCUEIL = ('#faq', '#contact')
 ETIQUETTE = 'sur-titre'
 CTA = '<a class="bouton bouton-plein" href="tel:+33493146068">Appeler : 04 93 14 60 68</a>'
 BOUTON_404 = 'bouton bouton-plein'
@@ -31,6 +31,11 @@ FAQ_MAGASIN = [
     ('Faut-il appeler avant de venir ?', 'C’est conseillé, surtout pour un oiseau précis : un appel au 04 93 14 60 68 permet de savoir s’il est toujours disponible.'),
     ('Peut-on demander conseil sans acheter ?', 'Bien sûr. Alimentation, cage, cohabitation, soins : les conseils font partie de la maison.'),
 ]
+FAQ_CONSEILS = [
+    ('Quelle taille de cage pour un canari ou une perruche ?', 'La plus grande possible, et surtout plus longue que haute : les oiseaux volent à l’horizontale. Pour un couple de perruches, comptez au moins 80 cm de long.'),
+    ('Que donner à manger à un oiseau de cage ?', 'Un mélange de graines adapté à l’espèce, un peu de verdure fraîche bien lavée, un os de seiche pour le calcium et de l’eau propre changée chaque jour. Jamais d’avocat ni de chocolat.'),
+    ('Un oiseau peut-il vivre seul ?', 'Les perruches, les inséparables et les diamants mandarins sont des oiseaux sociaux : ils vivent mieux à deux ou en groupe. Le canari mâle, lui, s’accommode bien de la vie seul et chante davantage.'),
+]
 
 PAGES = [
     dict(chemin='oiseaux/', titre='Canaris, perruches, inséparables à Nice : les oiseaux disponibles | Oisellerie Ange',
@@ -48,6 +53,11 @@ PAGES = [
          sur='Le magasin', h1='Une oisellerie au cœur de Nice',
          intro='Venez voir les oiseaux, poser vos questions et repartir avec tout ce qu’il faut pour bien les installer.',
          blocs=[('section', 'magasin', None), ('section', 'contact', None)], faq=FAQ_MAGASIN, fil='Le magasin'),
+    dict(chemin='conseils/', titre='Bien accueillir un canari ou une perruche : cage, nourriture, compagnie | Oisellerie Ange Nice',
+         description='Taille de cage, alimentation, oiseau seul ou à deux : les conseils de l’Oisellerie Ange, 11 rue Léotardi à Nice, avant d’adopter un canari, une perruche ou des inséparables.',
+         sur='Conseils', h1='Bien accueillir son oiseau',
+         intro='Trois questions à se poser avant d’adopter, et nos réponses de passionnés. Pour le reste, passez nous voir rue Léotardi.',
+         blocs=[('section', 'conseils', None), ('section', 'contact', None)], faq=FAQ_CONSEILS, fil='Conseils'),
 ]
 
 NL = '\n'
